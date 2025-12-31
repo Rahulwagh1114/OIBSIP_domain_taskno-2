@@ -1,0 +1,249 @@
+*{
+    margin: 0;
+    padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+.navBar{
+    width:100%;
+    height: 1.8rem;
+       display: flex;
+    justify-content: flex-end;
+    display: flex;
+   color: white;
+   
+}
+.navBar ul{
+    display: flex;
+    list-style: none;
+    margin-right: 4rem;
+    margin-top: 10px;
+}
+.navBar ul li a{
+    margin-left:1.2rem;
+    text-decoration: none;
+    font-size: 1.1rem;
+   color:wheat;
+ font-weight: bold;
+     transition: transform 0.3s ease;
+}
+.navBar ul li a:hover{
+    color: white;
+     font-size: 18px;
+}
+.navBar ul li{
+  position: relative;   /* 🔥 important */
+}
+
+#navAbout a{
+color:#d4a017;
+}
+
+.underline{
+  position: absolute;
+  bottom: -8px;          /* text ke niche */
+  left: 64%;
+  transform: translateX(-50%);
+  width: 45px;
+  height: 4px;
+  background: #d4a017;
+  border-radius: 10px;
+}
+
+#navHeading{ 
+    position:absolute;
+    left:3rem;
+     font-size: 1.2rem;
+     font-weight:bold;
+    color:#d4a017;
+     margin-top: 10px;
+     cursor: pointer;
+}
+#navHeading i{
+  color:darkgoldenrod;
+}
+.aboutContainer{
+    min-height: 100vh;
+    background-color: black;
+    overflow: hidden;
+}
+.mainContainer{
+ margin: 1.5rem 1.5rem 1.5rem 1.5rem;
+ background-color: rgb(21, 20, 20);
+  min-height: 100vh;
+  border-radius: 2rem;
+   overflow: hidden;
+}
+.mainContainer ul li{
+    color: white;
+}
+h1{
+    font-weight: bold;
+    margin-left: 2.5rem;
+    margin-top: 2rem;
+     color: rgb(184, 128, 24);
+}
+.containt{
+    margin: auto;
+    margin-left: 4rem;
+}
+.descMe {
+    color: white;
+    line-height: 1.6rem;
+    opacity: 0.7;
+}
+.cartsDiv{
+    display: flex;
+    flex-wrap: wrap;
+}
+.carts{
+    display: flex;
+    flex-wrap: wrap;
+    height: 10%;
+    background-color:rgb(31, 30, 30); 
+    padding: 2rem;
+    margin: 30px;
+    border-radius: 1.5rem;
+    color: white;
+     transition: transform 0.3s ease;
+     cursor: pointer;
+}
+.icon{
+    font-size: 50px;
+    padding: 1rem;
+    margin: auto;
+    color: rgb(184, 128, 24);
+}
+.cartInfo{
+    width:18.75rem;
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+.cartInfo p{
+opacity: 0.7;
+}
+h2{
+     font-weight: bold;
+     color:white;
+}
+.h3{
+    padding-bottom: 15px;
+    font-weight: bold;
+}
+
+.exCartsDiv{
+    display: flex;
+    flex-wrap: wrap;
+}
+.cartex{
+    height: 15%;
+   background-color: rgb(31, 30, 30);
+    display: flex;
+     width:15.35rem;
+    flex-wrap: wrap;
+    padding: 1.5rem;
+    color: white;
+    border-radius: 20px;
+    margin: 20px;
+     transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.iconEx {
+    font-size: 40px;
+    margin: auto;
+    color: rgb(184, 128, 24);
+    padding-bottom: 10px;
+}
+.infoEx{
+   padding-left: 7px;
+}
+.infoEx p{
+    padding-left: 10px;
+    opacity: 0.7;
+}
+h3{
+    font-weight: bold;
+}
+h4{
+    font-style: italic;
+}
+    p {
+  line-height: 1.5;
+}
+
+.cartex:hover{
+   transform: scale(1.06);            /* 1.07 = 7% bigger */
+}
+.cartex h3:hover{
+    color: rgb(184, 128, 24);
+}
+
+
+.carts:hover{
+      transform: scale(1.06);            /* 1.07 = 7% bigger */
+}
+
+.carts h3:hover{
+     color: rgb(184, 128, 24);
+}
+
+
+
+/* 📱 Mobile Portrait */
+@media (max-width: 768px) and (orientation: portrait) {
+.aboutContainer{
+    height: auto;  
+    overflow: hidden;  
+   width:auto;
+}       
+.mainContainer{
+  height: auto;
+   overflow: hidden;   
+   width:auto;
+}           
+    h1, h2{
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .containt{
+        margin-left: 0;
+    }
+
+    .descMe{
+        text-align: center;
+    }
+
+    .carts, .cartex{
+        margin: 0 auto;
+        margin-bottom: 1rem;
+    }
+
+    .icon, .iconEx{
+        margin: 0 auto 1rem;
+    }
+
+    .cartInfo, .infoEx{
+        text-align: center;
+    }
+    /* NAVBAR */
+  .navBar {
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+  }
+
+  .navBar ul {
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #navHeading {
+    position: static;
+    margin-bottom: 0.5rem;
+  }
+
+
+}
